@@ -21,13 +21,14 @@ $routes->post('users/update', 'Users::update');
 $routes->delete('users/delete/(:num)', 'Users::delete/$1');
 $routes->post('users/fetchRecords', 'Users::fetchRecords');
 
-// User Person routes
-$routes->get('/person', 'Person::index');
-$routes->post('person/save', 'Person::save');
-$routes->get('person/edit/(:segment)', 'Person::edit/$1');
-$routes->post('person/update', 'Person::update');
-$routes->delete('person/delete/(:num)', 'Person::delete/$1');
-$routes->post('person/fetchRecords', 'Person::fetchRecords');
+// profiling Acounts routes
+
+$routes->get('/profiling', 'Profiling::index');
+$routes->post('profiling/save', 'Profiling::save');
+$routes->get('profiling/edit/(:segment)', 'Profiling::edit/$1');
+$routes->post('profiling/update', 'Profiling::update');
+$routes->delete('profiling/delete/(:num)', 'Profiling::delete/$1');
+$routes->post('profiling/fetchRecords', 'Profiling::fetchRecords');
 
 // Logs routes for admin
 $routes->get('/log', 'Logs::log');
